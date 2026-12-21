@@ -10,7 +10,7 @@ dependencies = [
     "ne-events",
     "ne-obs",
     "ne-net",
-    "litellm==1.100.4",
+    "litellm==1.101.3",
     "sqlalchemy>=2.0.51,<2.1",
     "opentelemetry-api>=1.43,<2",
 ]
