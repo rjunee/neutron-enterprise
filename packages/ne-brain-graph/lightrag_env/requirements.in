@@ -18,9 +18,9 @@
 # embedding_func is a DETERMINISTIC local hash-embedding (zero network). Verified
 # 2026-07-09 (tier2-spec §8).
 #
-# Pin: lightrag-hku==1.5.4 (MIT; released 2026-06-24). Compile with (NEVER
+# Pin: lightrag-hku==1.5.5 (MIT; released 2026-06-24). Compile with (NEVER
 # hand-edit requirements.txt):
 #   uv pip compile packages/ne-brain-graph/lightrag_env/requirements.in --universal \
 #       --python-version 3.12 --generate-hashes \
 #       -o packages/ne-brain-graph/lightrag_env/requirements.txt
-lightrag-hku==1.5.4
+lightrag-hku==1.5.5
